@@ -16,37 +16,37 @@ import { GiPlantSeed } from "react-icons/gi";
     },
     {
         id:2,
-        name:"Nuts",
+        name:"breakfast",
         icon:<GiFruitTree  className="w-[60px] h-[60px] text-green-600"/>,
 
     },
     {
         id:3,
-        name:"Dried Fruits",
+        name:"soups",
         icon:<GiCoconuts className="w-[60px] h-[60px] text-green-600"  />,
 
     },
     {
         id:4,
-        name:"Seeds",
+        name:"pizza",
         icon:<GiPlantSeed className="w-[60px] h-[60px] text-green-600" />,
 
     },
     {
         id:5,
-        name:"Raisins & Dates",
+        name:"pasta",
         icon:<GiPlantSeed className="w-[60px] h-[60px] text-green-600" />,
 
     },
     {
         id:6,
-        name:"Exotic Fruits",
+        name:"main_course",
         icon:<GiPlantSeed className="w-[60px] h-[60px] text-green-600"  />,
 
     },
     {
         id:7,
-        name:"Combo Packs",
+        name:"burger",
         icon:<GiPlantSeed  className="w-[60px] h-[60px] text-green-600" />,
 
     },
